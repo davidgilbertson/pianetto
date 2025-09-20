@@ -1,0 +1,6 @@
+ - [ ] Implement scale pattern that goes up five semitones, then down again, then repeats once (17 notes all up). The moves up a semitone and repeats. Use soundfont acoustic piano. Normalize the audio file to gain = 1. BPM 280. Play/stop button
+ - [ ] Design for mobile first (assume min of ~400px wide)
+ - [ ] Add BPM +10 and -10 buttons, show BPM (between the buttons)
+ - [ ] Save all settings to local storage
+ - [ ] Implement lower and upper limit. E.g. it should start at LOWER limit, play the pattern, and then go up one semitone and keep repeating, going up until the top note is UPPER limit, then start going down again. User enters min an max, e.g. C2 - C4. Make a little piano that goes from C2 to C7
+ - [ ] Allow multiple, user-defined (and named) scale patterns. Default name should be the steps (e.g. 2, 2, 1, 2, -1, -1, -2). Assume all steps in the pattern at the same length.
